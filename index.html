@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+      <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(https://images.pexels.com/photos/18296466/pexels-photo-18296466/free-photo-of-3d-printing.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;  
+    background-attachment: fixed; 
+    background-position: center;  
+    box-shadow: 50px;
+    
+
+}
+.a{
+    width: 100%;
+    height: 60px;
+    background-color: rgb(131, 236, 2);
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+.a .b{
+    width: 35%;
+    height: 60px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.a .b a{
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+}
+.a .b a:hover{
+    background-color: rgb(2, 2, 2);
+    color: white;
+
+}
+.s{
+    width: 100%;
+    height: 100px;
+    background-color: rgb(4, 4, 4);
+    font-size: 50px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.s .sh{
+    width: 50%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-style: inherit;
+}
+.s .sh:hover{
+    font-size:60px ;
+
+}
+.s  .shi{
+    width: 10%;
+    height: 100px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bo{
+    width: 100%;
+    height: 500px;
+    /* border: 2px  solid white ; */
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(rgba(113, 78, 78, 0.5), rgba(248, 245, 245, 0.5)),url("yourimage.jpg");
+
+}
+.bo .boi{
+    width: 60%;
+    height: 500px;
+    /* border: 2px solid yellow; */
+}
+.bo .boi .boin{
+    width: 100%;
+    height: 250px;
+    /* border: 2px  solid white ; */
+}
+.bo .boi .boin .r{
+    padding-top: 150px;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 65px;
+    font-weight: bolder;
+}
+.bo .boi .boin .r .rainbow-text {
+    font-size: 60px;               
+    font-weight: bold;                  
+    background: linear-gradient(90deg, red, orange, yellow, green, blue, indigo, violet);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.bo .boi .boini{
+    width: 100%;
+    height: 250px;
+        /* border: 2px  solid white ; */
+}
+.bo .boi .boini .ra{
+    width: 100%;
+    height: 100px;
+    padding-bottom: 150px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+}
+.k{
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 150px;
+    padding-right: 150px;
+
+}
+
+.k .a{
+    width: 40%;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+.k .ku{
+    width: 40%;
+    height: 350px;
+    border-radius: 20px;
+}
+.zoo {
+    transition: transform 0.3s ease; 
+}
+.zoo:hover {
+    transform: scale(1.1);
+}
+.blur-box {
+    background: rgba(255, 255, 255, 0.4);  
+    backdrop-filter: blur(12px);           /* blur effect behind box */
+    -webkit-backdrop-filter: blur(12px);
+    
+    border-radius: 20px;
+    padding: 30px;
+    margin: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+.card {
+    background: white;            
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+        .footer-section {
+    width: 100%;
+    background: rgba(131, 236, 2, 0.85);
+    backdrop-filter: blur(10px);
+    padding: 40px 0 10px;
+    color: black;
+    margin-top: 30px;
+}
+
+.footer-container {
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+.footer-col h4 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.footer-col p,
+.footer-col li a {
+    font-size: 15px;
+    color: black;
+    opacity: 0.9;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+}
+
+.footer-col ul li a {
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+    color: white;
+}
+
+.social-links a {
+    font-size: 22px;
+    margin-right: 12px;
+    text-decoration: none;
+    color: black;
+    transition: 0.3s ease-in-out;
+}
+
+.social-links a:hover {
+    transform: scale(1.2);
+    color: white;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255,255,255,0.4);
+    font-size: 14px;
+}
+    </style>
+</head>
+<body>
+    <div class="a">
+        <div class="b">
+            <a href="">HOME</a>
+            <a href="http://127.0.0.1:5500/project2nd.html">ABOUT US</a>
+            <a href="http://127.0.0.1:5500/project3rd.html">CONTACT US</a>
+        </div>
+    </div>
+    <div class="s">
+        <div class="sh">
+            3D PRINTING COMPANY
+        </div>
+        <div class="shi"> 
+            <button type="button" class="btn  position-relative">
+                🛒
+                <span class="position-absolute top-0 start-100 translate-middle p-2 bg-danger border border-light rounded-circle">
+                    <span class="visually-hidden">New alerts</span>
+                </span>
+            </button>
+        </div>
+    </div>
+    <div class="bo">
+        <div class="boi">
+            <div class="boin">
+                <div class="r">
+                    
+                    <div class="rainbow-text">Industrial 3D Printing</div>
+                </div>
+               </div>
+            <div class="boini">
+                <div class="ra">
+                    Tailored additive manufacturing solutions for industry, health care, and education
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <div class="k">
+        <div class="a" style="background-image:url(https://www.bing.com/th/id/OGC.caa61eb7bd5d6b0253ab980051f732df?o=7&pid=1.7&rm=3&rurl=https%3a%2f%2fmedia.giphy.com%2fmedia%2fR3H7UiNMdykYE%2fgiphy.gif&ehk=FN2%2fCVeeXgBQQGmlzN5BC%2fd0qbDerOsYMGu8NUtwDg8%3d); background-position: center; background-repeat: no-repeat; background-size: cover;"></div>
+        <div class="ku">
+            <div  class="zoo" style=" padding-top: 65px; color: white; text-align: center; background: transparent; border-radius: 15px;">
+        <h3 style="font-size: 35px; margin-bottom: 10px;">Educational Workshops</h3>
+        <p style="font-size: 16px;">Hands-on training for students and educators. Learn to design, print, and innovate with our guided sessions, using cutting-edge technology to spark creativity in STEM fields.</p>
+        <p style="font-size: 14px; margin-top: 10px;"><em>Topics: CAD basics, material science, and real-world projects.</em></p>
+    </div>
+        </div>
+    </div>
+    <div class="k">
+        <div class="a" style="background-color: transparent;">
+            <div class="zoo" style="padding: 20px; color: white; text-align: center; background: transparent; border-radius: 15px;">
+              <h3 style="font-size: 35px; margin-bottom: 10px;">Client Success Stories</h3>
+              <p style="font-size: 16px;">"Our partnership with this 3D printing company cut prototyping time by 50% and saved us thousands in R&D costs." – John D., Engineering Lead at TechCorp.</p>
+              <p style="font-size: 14px; margin-top: 10px;"><em>Explore more case studies in healthcare, education, and industry. Contact us to start your project!</em></p>
+          </div>
+        </div>
+        <div class="ku" style="background-image: url(data:image/webp;base64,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); background-position: center; background-repeat: no-repeat; background-size: cover;"></div>
+    </div>
+        <div class="k">
+        <div class="a" style="background-image: url(https://media.giphy.com/media/HkLlFZClCU7bW/giphy.gif); background-position: center; background-repeat: no-repeat; background-size: cover;"></div>
+        <div class="ku">
+            <div class="zoo" style="padding: 20px; color: white; text-align: center; background: transparent; border-radius: 15px;">
+                <h3 style="font-size: 35px; margin-bottom: 10px;">Industrial Applications</h3>
+                <p style="font-size: 16px;">Transform manufacturing with our large-scale 3D printing. From automotive parts to aerospace components, we deliver durable, custom solutions that reduce waste and accelerate production timelines.</p>
+                <ul style="text-align: left; margin-top: 10px;">
+                    <li>Automotive: Lightweight prototypes and tooling</li>
+                    <li>Aerospace: High-strength, heat-resistant parts</li>
+                    <li>Energy: Custom molds for renewable tech</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+        <div class="k">
+        <div class="a" style="background-color: transparent;  backdrop-filter:blur(3px);">
+                   <div class="zoo" style="padding: 20px; color: white; text-align: center; background: transparent; border-radius: 15px;">
+            <h3 style="font-size: 35px; margin-bottom: 10px;">Healthcare Applications</h3>
+            <p style="font-size: 16px;">Revolutionize medical innovation with our custom 3D-printed prosthetics, surgical models, and implants. Precision printing ensures biocompatibility and rapid customization for patient-specific needs.</p>
+            <p style="font-size: 14px; margin-top: 10px;"><em>From anatomical models to wearable devices – explore our healthcare case studies. Partner with us for life-saving solutions!</em></p>
+            <p style="font-size: 16px; margin-top: 15px;">"Their 3D-printed heart model helped us save a patient's life during complex surgery." – Dr. Sarah L., Cardiologist at MedLife Hospital.</p>
+        </div>
+        </div>
+        <div class="ku" style="background-image: url(https://www.mirrorreview.com/wp-content/uploads/2024/04/Diverse-Applications-of-3D-Printing-in-the-Medical-Field--768x389.jpg); background-position: center; background-repeat: no-repeat; background-size: cover;"></div>
+    </div>
+    <div class="blur-box">
+    <div class="col" >
+    <div class="row" style="display: flex; gap: 20px; justify-content: center; padding: 20px; ">
+      
+      <div class="col-md-3 col-sm-6" style="border-radius: 200px;">
+        <div class="card h-100 shadow-sm">
+          <img src="https://www.drdflo.com/assets/img/How-to-build-a-3d-printer/how-to-build-a-3d-printer-3.jpg" class="card-img-top" alt="Dog Toy" style="height: 250px;">
+          <div class="card-body text-center">
+            <h5 class="card-title">Portable 3D Printer - Compact FDM 3D Printer with Removable Build Plate</h5>
+            <span class="text-yellow-400 text-lg">★★★★★</span>
+        <p class="text-indigo-600 font-bold mb-3">₹250 <span style="text-decoration: line-through;">₹599</span> <br>35% off
+Bank Offer</p>
+            <a href="#checkout" class="btn btn-outline-primary">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+
+     <div class="col-md-3 col-sm-6">
+        <div class="card h-100 shadow-sm">
+          <img src="https://th.bing.com/th/id/OIP.rqNgxLqW2ixCrELoFgc77QHaD6?w=335&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" class="card-img-top" alt="Dog Toy" style="height: 250px;">
+          <div class="card-body text-center">
+            <h5 class="card-title">FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling</h5>
+            <span class="text-yellow-400 text-lg">★★★★★</span>
+        <p class="text-indigo-600 font-bold mb-3">₹250 <span style="text-decoration: line-through;">₹599</span><br>35% off
+Bank Offer</p>
+            <a href="#checkout" class="btn btn-outline-primary">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-6">
+        <div class="card h-100 shadow-sm">
+          <img src="https://th.bing.com/th/id/OIP.NLah7utEwVMTlcO0GXkW2wHaE2?w=284&h=186&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" class="card-img-top" alt="Dog Toy" style="height: 250px;">
+          <div class="card-body text-center">
+            <h5 class="card-title">Creality K2 Plus Combo 3D Printer, Multi Color Printing with New CFS</h5>
+            <span class="text-yellow-400 text-lg">★★★★★</span>
+        <p class="text-indigo-600 font-bold mb-3">₹250 <span style="text-decoration: line-through;">₹599</span><br>35% off
+Bank Offer</p>
+            <a href="#checkout" class="btn btn-outline-primary">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    </div>
+        <div class="col">
+    <div class="row" style="display: flex; gap: 20px; justify-content: center; padding: 20px; ">
+      
+      <div class="col-md-3 col-sm-6" style="border-radius: 200px;">
+        <div class="card h-100 shadow-sm">
+          <img src="https://th.bing.com/th/id/OIP.xJXK8QhUQi8RPGW-kIwWqQHaFj?w=244&h=183&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" class="card-img-top" alt="Dog Toy" style="height: 250px;">
+          <div class="card-body text-center">
+            <h5 class="card-title">Large Scale 3D Printers - Builder 3D Printers</h5>
+            <span class="text-yellow-400 text-lg">★★★★★</span>
+        <p class="text-indigo-600 font-bold mb-3">₹250 <span style="text-decoration: line-through;">₹599</span> <br>35% off
+Bank Offer</p>
+            <a href="#checkout" class="btn btn-outline-primary">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+
+     <div class="col-md-3 col-sm-6">
+        <div class="card h-100 shadow-sm">
+          <img src="https://th.bing.com/th/id/OIP.PABxP1DlKH-JbuEW04SU1wHaEo?w=282&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" class="card-img-top" alt="Dog Toy" style="height: 250px;" style="height: 250px;">
+          <div class="card-body text-center">
+            <h5 class="card-title">ELEGOO Neptune 3 Pro 3D Printer, Quick Assembly with Auto Leveling</h5>
+            <span class="text-yellow-400 text-lg">★★★★★</span>
+        <p class="text-indigo-600 font-bold mb-3">₹250 <span style="text-decoration: line-through;">₹599</span> <br> 35% off
+Bank Offer</p>
+            <a href="#checkout" class="btn btn-outline-primary">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-6">
+        <div class="card h-100 shadow-sm">
+          <img src="https://th.bing.com/th/id/OIP.k6q71J0h2l6rCjEsV9Z0vAHaE8?w=275&h=185&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" class="card-img-top" alt="Dog Toy" style="height: 250px;">
+          <div class="card-body text-center">
+            <h5 class="card-title">Creality Ender 3 V3 SE 3D Printer, 250mm/s Printing Speed DIY 3D Printers with CR Touch Auto Leveling</h5>
+            <span class="text-yellow-400 text-lg">★★★★★</span>
+        <p class="text-indigo-600 font-bold mb-3">₹250 <span style="text-decoration: line-through;">₹599</span> <br>35% off
+Bank Offer</p>
+            <a href="#checkout" class="btn btn-outline-primary">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    </div>
+    </div>
+<div style="width:100%; padding:50px 0; background:rgba(0,0,0,0.6); color:white; text-align:center;">
+
+    <h1 style="font-size:45px; font-weight:bold; margin-bottom:20px;">
+        Our Services
+    </h1>
+
+    <p style="font-size:20px; width:70%; margin:auto; margin-bottom:40px;">
+        We provide end-to-end 3D printing solutions using advanced industrial technology. 
+        From prototyping to mass manufacturing — we deliver precision, speed, and quality.
+    </p>
+    <div style="width:90%; margin:auto; display:flex; justify-content:space-around;flex-wrap:wrap;">
+
+        <div style="width:300px; padding:20px; background:white; color:black; border-radius:15px; margin:20px;box-shadow:0px 0px 15px rgba(255,255,255,0.3);">
+            <h3>🛠 Rapid Prototyping</h3>
+            <p>Quick and accurate prototype models ready for testing and development.</p>
+        </div>
+
+        <div style="width:300px; padding:20px; background:white; color:black; border-radius:15px; margin:20px;box-shadow:0px 0px 15px rgba(255,255,255,0.3);">
+            <h3>🏭 Industrial Manufacturing</h3>
+            <p>High-precision printing for large-scale production in multiple industries.</p>
+        </div>
+
+        <div style="width:300px; padding:20px; background:white; color:black; border-radius:15px; margin:20px;box-shadow:0px 0px 15px rgba(255,255,255,0.3);">
+            <h3>🎓 Educational Training</h3>
+            <p>Workshops, demonstrations, and training for colleges and institutions.</p>
+        </div>
+
+    </div>
+</div>
+<div style="width:100%;  padding:60px 20px;  background:rgba(255,255,255,0.2);  backdrop-filter:blur(3px); text-align:center; color:white;">
+    <h1 style="font-size:40px; font-weight:bold;">Why Choose Us?</h1>
+
+    <div style="width:80%;margin:auto;margin-top:40px;display:flex;justify-content:space-between;flex-wrap:wrap;">
+        <div style="width:300px; margin:20px;">
+            <h2>✔ High Accuracy</h2>
+            <p>We use industrial-grade printers to ensure tight tolerances.</p>
+        </div>
+        <div style="width:300px; margin:20px;">
+            <h2>✔ Fast Delivery</h2>
+            <p>We complete prints quickly without compromising quality.</p>
+        </div>
+        <div style="width:300px; margin:20px;">
+            <h2>✔ Affordable Pricing</h2>
+            <p>Best rates for students, startups, and professionals.</p>
+        </div>
+    </div>
+</div>
+    <footer class="footer-section">
+    <div class="footer-container">
+        
+        <div class="footer-col">
+            <h4>3D PRINTING COMPANY</h4>
+            <p>Leading the future of industrial additive manufacturing with reliable, high-precision solutions.</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Contact</h4>
+            <p>Email: info@3dprinting.com</p>
+            <p>Phone: +91 98765 43210</p>
+            <p>Location: Hyderabad, India</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Follow Us</h4>
+            <div class="social-links">
+                <a href="#">🌐</a>
+                <a href="#">📘</a>
+                <a href="#">📸</a>
+                <a href="#">🐦</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2025 3D Printing Company | All Rights Reserved
+    </div>
+</footer>
+</body>
+</html>

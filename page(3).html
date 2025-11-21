@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact With Us</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: #eef2f3;
+    }
+
+    header {
+        background: linear-gradient(45deg, rgba(0, 153, 255, 0.85), rgba(0, 255, 204, 0.85));
+
+        color: white;
+        text-align: center;
+        padding: 18px;
+        font-size: 28px;
+        font-weight: bold;
+    }
+
+    .container {
+        max-width: 900px;
+        margin: 30px auto;
+        background: white;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+        color:linear-gradient(45deg, rgba(0, 153, 255, 0.85), rgba(0, 255, 204, 0.85));
+        margin-bottom: 10px;
+    }
+
+    label {
+        font-weight: bold;
+        color: #333;
+    }
+
+    input, select, textarea {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 15px;
+    }
+
+    button {
+        background: linear-gradient(45deg, rgba(0, 153, 255, 0.85), rgba(0, 255, 204, 0.85));
+        color: white;
+        padding: 12px 20px;
+        font-size: 18px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        width: 100%;
+    }
+
+    button:hover {
+        background: linear-gradient(45deg, rgba(0, 153, 255, 0.85), rgba(0, 255, 204, 0.85));
+    }
+
+    .company-box {
+        background: linear-gradient(45deg, rgba(0, 153, 255, 0.85), rgba(0, 255, 204, 0.85));
+        color: white;
+        padding: 20px;
+        border-radius: 12px;
+        margin-top: 20px;
+        font-size: 17px;
+        line-height: 1.6;
+    }
+</style>
+</head>
+<body>
+
+<header>Contact With Us</header>
+
+<div class="container">
+
+    <h2>Fill Your Details</h2>
+
+    <form id="contactForm" onsubmit="return validateForm()">
+
+        <label>Name:</label>
+        <input type="text" id="name" placeholder="Enter your name" />
+
+        <label>Phone Number:</label>
+        <input type="text" id="phone" placeholder="Enter your phone number" />
+
+        <label>Email (Gmail):</label>
+        <input type="text" id="gmail" placeholder="Enter your Gmail" />
+
+        <label>Gender:</label>
+        <select id="gender">
+            <option value="">Select Gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <label>Message / Your Requirements:</label>
+        <textarea id="message" rows="4" placeholder="Write something..."></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <div class="company-box">
+        <h3>📍 Company Details</h3>
+        <p><b>Company Name:</b> FutureTech 3D Printers Pvt. Ltd.</p>
+        <p><b>Location:</b> Hyderabad, Telangana, India</p>
+        <p><b>Contact Number:</b> +91 98765 43210</p>
+        <p><b>Email:</b> support@futuretech3d.com</p>
+        <p>We provide the best quality 3D printing machines and support across India.</p>
+    </div>
+
+</div>
+
+<script>
+function validateForm() {
+    let name = document.getElementById("name").value.trim();
+    let phone = document.getElementById("phone").value.trim();
+    let gmail = document.getElementById("gmail").value.trim();
+    let gender = document.getElementById("gender").value;
+    let message = document.getElementById("message").value.trim();
+
+    if (name === "") {
+        alert("Please enter your name");
+        return false;
+    }
+
+    if (phone === "" || phone.length !== 10 || isNaN(phone)) {
+        alert("Enter a valid 10-digit phone number");
+        return false;
+    }
+
+    if (!gmail.endsWith("@gmail.com")) {
+        alert("Enter a valid Gmail address (example@gmail.com)");
+        return false;
+    }
+
+    if (gender === "") {
+        alert("Please select your gender");
+        return false;
+    }
+
+    if (message.length < 5) {
+        alert("Message must be at least 5 characters long");
+        return false;
+    }
+
+    alert("Form Submitted Successfully!");
+    return true;
+}
+</script>
+
+</body>
+</html>
